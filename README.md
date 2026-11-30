@@ -28,8 +28,8 @@ Right now I'm going deeper into **Android (Kotlin)** and **AI search and machine
 |---|---|---|
 | **[KidsTicTacToe](https://github.com/Adukani26/KidsTicTacToe)** | Tic-tac-toe for kids aged 3–10, with an AI opponent whose difficulty adapts to how well the child is playing, so it's never too easy and never frustrating. | Mobile · AI |
 | **[PS-Agents](https://github.com/Adukani26/PS-Agents)** | A searching agent for a self-driving trailer that plans routes across a graph of Kenyan highways, e.g. Nairobi → Kisumu, and compares search strategies. | Python · Jupyter |
-| **[Taskman](https://github.com/Adukani26/Taskman)** | <!-- TODO: one line on what Taskman does --> Task manager app for Android. | Kotlin |
-| **[urbanbot](https://github.com/Adukani26/urbanbot)** | <!-- TODO: one line on what urbanbot does --> | JavaScript |
+| **Taskman** *(private)* | Task manager app for Android. | Kotlin |
+| **[urbanbot](https://github.com/Adukani26/urbanbot)** | Control dashboard for a city-maintenance robot at Konza Technopolis: live telemetry and camera feed, plus zone-by-zone job scheduling (mowing, clearing, patrols) sent to the robot over MQTT. | Node.js · Fastify · MQTT · Redis · Postgres · Docker |
 | **[Data-Wrangling](https://github.com/Adukani26/Data-Wrangling)** | Cleaning and reshaping messy real-world datasets. | Python · pandas |
 | **[Python-DSA](https://github.com/Adukani26/Python-DSA)** | Data structures and algorithms worked through in Python notebooks. | Python · Jupyter |
 
@@ -53,10 +53,8 @@ Right now I'm going deeper into **Android (Kotlin)** and **AI search and machine
 class Adan:
     based_in    = "Nairobi, Kenya 🇰🇪"
     studying    = "BSc Informatics & Computer Science @ Strathmore"
-    focus       = ["Android (Kotlin)", "AI agents", "data wrangling"]
+    focus       = ["Android (Kotlin)", "AI agents", "robotics dashboards", "data wrangling"]
     learning    = "something new every semester"
-    # TODO: add 1–2 things about you that aren't code (sport, music, games...)
-    fun_fact    = "..."
 
     def status(self):
         return "debugging" if self.coffee < 1 else "shipping"
@@ -71,8 +69,6 @@ class Adan:
 
 <p>
   <a href="mailto:adan.konse@strathmore.edu"><img src="https://skillicons.dev/icons?i=gmail" alt="Email"/></a>
-  <!-- TODO: replace with your LinkedIn URL, or delete this line -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
   <a href="https://github.com/Adukani26"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
 </p>
 
