@@ -49,21 +49,10 @@ data class Developer(
 | 🧮 | [**Python-DSA**](https://github.com/Adukani26/Python-DSA) | Data structures and algorithms, worked through in Python notebooks |
 | 🧹 | [**Data-Wrangling**](https://github.com/Adukani26/Data-Wrangling) | Hands-on data cleaning exercises |
 
-### `> stats`
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adukani26&show_icons=true&hide_border=true&bg_color=0a0e14&title_color=3DDC84&icon_color=A97BFF&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adukani26&layout=compact&hide_border=true&bg_color=0a0e14&title_color=3DDC84&text_color=c9d1d9" alt="Top languages" />
-</p>
+### `> streak`
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Adukani26&hide_border=true&background=0a0e14&ring=3DDC84&fire=DA5B0B&currStreakLabel=3DDC84&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b95a7" alt="Contribution streak" />
-</p>
-
-### `> activity`
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adukani26&bg_color=0a0e14&color=c9d1d9&line=3DDC84&point=A97BFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 ---
