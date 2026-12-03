@@ -1,47 +1,24 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=adukani26&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=adukani26&mode=dark&v=2026-11-11" width="100%" alt="Adan's pixel studio" />
-</picture>
-
-<sub>The window shows the weather in Nairobi, Kenya right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
-
-<a href="https://github.com/adukani26">GitHub</a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=adukani26&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/studio-about?username=adukani26&mode=dark&v=2026-11-11" width="100%" alt="About Adan: ICS student @ Strathmore · Android (Kotlin) · AI agents · Nairobi" />
-</picture>
-
-### `> about`
-
-**Adan** — ICS student @ Strathmore · Android (Kotlin) · AI agents · Nairobi.
-Working on **KidsTicTacToe** right now.
-
-`Nairobi, Kenya` · `4 followers` · `11 repositories`
-
-### `> stats`
-
-| Commits | Pull requests | Stars | Best streak |
-|:-:|:-:|:-:|:-:|
-| **34** | **0** | **0** | **3 days** |
-
-### `> projects`
-
-| Project | What it is |
-|---|---|
-| [**Data-Wrangling**](https://github.com/adukani26/Data-Wrangling) | Practical exercise 2 on data cleaning |
-| [**KidsTicTacToe**](https://github.com/adukani26/KidsTicTacToe) | Tic-Tac-Toe with adaptive difficulty for children aged 3–10 |
-| [**PS-Agents**](https://github.com/adukani26/PS-Agents) | Searching agent for a self-driving trailer: plans routes across a Kenyan highway graph (Nairobi → Kisumu) · Jupyter Notebook |
-| [**Python-DSA**](https://github.com/adukani26/Python-DSA) | Data structures and algorithms worked through in Python notebooks · Jupyter Notebook |
-
-### `> activity`
-
-Contributions this year: **44** · Best streak: **3 days**
-
-<sub>Pixel Studio · made with <a href="https://www.gitskins.com">GitSkins</a></sub>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adukani26/Adukani26/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/Adukani26/Adukani26/output/github-snake.svg" alt="Snake eating my contribution graph"/>
-  </picture>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:006600,50:BB0000,100:000000&section=footer" width="100%"/>
+<p align="center"> <img src="./assets/pixel-desk.svg" width="100%" alt="Pixel art of Adan's desk at night: a window onto the Nairobi skyline, a monitor typing out build logs, a sticky note where an AI plays tic-tac-toe, a shelf of language books and a steaming cup of chai" /> </p> <p align="center"> <a href="https://github.com/Adukani26"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=3DDC84&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Adan+%F0%9F%91%8B;ICS+student+%40+Strathmore+University;Building+Android+apps+in+Kotlin;Teaching+agents+to+search+Kenyan+highways;Currently+shipping%3A+KidsTicTacToe" alt="Typing intro" /> </a> </p> <p align="center"> <img src="https://img.shields.io/badge/Nairobi-Kenya-3DDC84?style=flat-square&labelColor=0a0e14" alt="Nairobi, Kenya" /> <img src="https://img.shields.io/badge/ICS-Year_3-A97BFF?style=flat-square&labelColor=0a0e14" alt="ICS Year 3" /> <img src="https://komarev.com/ghpvc/?username=Adukani26&style=flat-square&color=61afef&label=profile+views" alt="Profile views" /> </p>
+> whoami
+kotlin
+data class Developer(
+    val name: String = "Adan",
+    val base: String = "Nairobi, Kenya 🇰🇪",
+    val studying: String = "Informatics & Computer Science @ Strathmore University",
+    val focus: List<String> = listOf("Android (Kotlin)", "AI agents", "Data wrangling"),
+    val currentlyBuilding: String = "KidsTicTacToe — an AI opponent that adapts to the player",
+    val fuel: String = "chai ☕",
+)
+> inventory
+<p> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Jupyter-DA5B0B?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/Java-b07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> </p>
+> quest log
+	Quest	Loot
+🎮	KidsTicTacToe	Tic-tac-toe for kids aged 3–10, with an AI that adjusts its difficulty to the player
+🚚	PS-Agents	A searching agent for a self-driving trailer that plans routes across a Kenyan highway graph, Nairobi → Kisumu
+🧮	Python-DSA	Data structures and algorithms, worked through in Python notebooks
+🧹	Data-Wrangling	Hands-on data cleaning exercises
+> stats
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adukani26&show_icons=true&hide_border=true&bg_color=0a0e14&title_color=3DDC84&icon_color=A97BFF&text_color=c9d1d9" alt="GitHub stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adukani26&layout=compact&hide_border=true&bg_color=0a0e14&title_color=3DDC84&text_color=c9d1d9" alt="Top languages" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=Adukani26&hide_border=true&background=0a0e14&ring=3DDC84&fire=DA5B0B&currStreakLabel=3DDC84&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b95a7" alt="Contribution streak" /> </p>
+> activity
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adukani26&bg_color=0a0e14&color=c9d1d9&line=3DDC84&point=A97BFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" /> </p>
+<p align="center"><sub>Pixel desk drawn by hand in SVG · stats refresh from GitHub · <code>adan@nairobi:~$ exit</code></sub></p>
