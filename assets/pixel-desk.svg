@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" shape-rendering="crispEdges" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <title>Adan's night-shift desk in Nairobi</title>
+
+  <!-- wall -->
+  <rect width="800" height="250" fill="#1b1f2e"/>
+  <rect y="236" width="800" height="14" fill="#161926"/>
+
+  <!-- ===== window with Nairobi night skyline ===== -->
+  <rect x="58" y="28" width="244" height="164" fill="#5a4330"/>
+  <rect x="70" y="40" width="220" height="140" fill="#0c1631"/>
+  <rect x="70" y="120" width="220" height="60" fill="#13224a"/>
+  <!-- moon -->
+  <rect x="246" y="52" width="16" height="16" fill="#f1e9c6"/>
+  <rect x="242" y="56" width="4" height="8" fill="#f1e9c6"/>
+  <rect x="250" y="56" width="4" height="4" fill="#d8cfa8"/>
+  <!-- stars -->
+  <g fill="#ffffff">
+    <rect x="86" y="52" width="2" height="2"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></rect>
+    <rect x="118" y="70" width="2" height="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.1s" repeatCount="indefinite"/></rect>
+    <rect x="150" y="48" width="2" height="2"><animate attributeName="opacity" values="1;0.3;1" dur="1.9s" repeatCount="indefinite"/></rect>
+    <rect x="196" y="62" width="2" height="2"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/></rect>
+    <rect x="226" y="88" width="2" height="2"><animate attributeName="opacity" values="1;0.2;1" dur="3.4s" repeatCount="indefinite"/></rect>
+    <rect x="98" y="94" width="2" height="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/></rect>
+    <rect x="276" y="104" width="2" height="2"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/></rect>
+  </g>
+  <!-- plane crossing the sky -->
+  <g transform="translate(60,76)">
+    <rect x="0" y="0" width="4" height="2" fill="#cfd6e6"/>
+    <rect x="4" y="0" width="2" height="2" fill="#ff5a5a"><animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></rect>
+    <animateTransform attributeName="transform" type="translate" values="60,76;300,66" dur="16s" repeatCount="indefinite"/>
+  </g>
+  <!-- skyline -->
+  <g fill="#070d1f">
+    <rect x="70" y="142" width="22" height="38"/>
+    <rect x="94" y="126" width="18" height="54"/>
+    <rect x="114" y="150" width="16" height="30"/>
+    <rect x="132" y="104" width="20" height="76"/>
+    <rect x="138" y="96" width="8" height="8"/>
+    <rect x="154" y="134" width="24" height="46"/>
+    <rect x="180" y="116" width="16" height="64"/>
+    <rect x="198" y="144" width="22" height="36"/>
+    <rect x="222" y="98" width="26" height="82"/>
+    <rect x="230" y="90" width="10" height="8"/>
+    <rect x="234" y="84" width="2" height="6"/>
+    <rect x="250" y="130" width="18" height="50"/>
+    <rect x="270" y="152" width="20" height="28"/>
+  </g>
+  <!-- tower beacon -->
+  <rect x="234" y="82" width="2" height="2" fill="#ff5a5a"><animate attributeName="opacity" values="1;0;0;1" dur="1.6s" repeatCount="indefinite"/></rect>
+  <!-- lit windows -->
+  <g fill="#ffcf5a">
+    <rect x="98" y="132" width="3" height="3"/>
+    <rect x="105" y="146" width="3" height="3"><animate attributeName="opacity" values="1;1;0;1" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="136" y="112" width="3" height="3"/>
+    <rect x="145" y="124" width="3" height="3"/>
+    <rect x="136" y="140" width="3" height="3"><animate attributeName="opacity" values="0;1;1;0" dur="7s" repeatCount="indefinite"/></rect>
+    <rect x="160" y="142" width="3" height="3"/>
+    <rect x="170" y="158" width="3" height="3"/>
+    <rect x="186" y="124" width="3" height="3"><animate attributeName="opacity" values="1;0;1" dur="4s" repeatCount="indefinite"/></rect>
+    <rect x="226" y="106" width="3" height="3"/>
+    <rect x="240" y="118" width="3" height="3"/>
+    <rect x="226" y="134" width="3" height="3"><animate attributeName="opacity" values="1;1;1;0" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="240" y="150" width="3" height="3"/>
+    <rect x="256" y="140" width="3" height="3"/>
+    <rect x="276" y="160" width="3" height="3"/>
+  </g>
+  <!-- window frame bars -->
+  <rect x="178" y="40" width="4" height="140" fill="#5a4330"/>
+  <rect x="70" y="108" width="220" height="4" fill="#5a4330"/>
+  <rect x="52" y="190" width="256" height="8" fill="#6e5440"/>
+
+  <!-- ===== sticky note: tic-tac-toe vs the adaptive AI ===== -->
+  <rect x="590" y="98" width="72" height="80" fill="#f2cf5b"/>
+  <rect x="590" y="98" width="72" height="8" fill="#e0b941"/>
+  <rect x="622" y="94" width="8" height="8" fill="#d9534f"/>
+  <g fill="#7a5d12">
+    <rect x="614" y="110" width="2" height="60"/>
+    <rect x="634" y="110" width="2" height="60"/>
+    <rect x="596" y="129" width="60" height="2"/>
+    <rect x="596" y="149" width="60" height="2"/>
+  </g>
+  <g stroke-width="3" fill="none">
+    <!-- move order: X4, O1, X0, O8, X6, O2, X3 (X wins 0-3-6) -->
+    <g stroke="#2b3a8c" opacity="0"><path d="M619 134 L629 144 M629 134 L619 144"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="12s" repeatCount="indefinite"/></g>
+    <g stroke="#b3261e" opacity="0"><circle cx="624" cy="119" r="5"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.16;0.17;0.92;1" dur="12s" repeatCount="indefinite"/></g>
+    <g stroke="#2b3a8c" opacity="0"><path d="M600 114 L610 124 M610 114 L600 124"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.26;0.92;1" dur="12s" repeatCount="indefinite"/></g>
+    <g stroke="#b3261e" opacity="0"><circle cx="644" cy="159" r="5"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.33;0.34;0.92;1" dur="12s" repeatCount="indefinite"/></g>
+    <g stroke="#2b3a8c" opacity="0"><path d="M600 154 L610 164 M610 154 L600 164"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.42;0.43;0.92;1" dur="12s" repeatCount="indefinite"/></g>
+    <g stroke="#b3261e" opacity="0"><circle cx="644" cy="119" r="5"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.51;0.92;1" dur="12s" repeatCount="indefinite"/></g>
+    <g stroke="#2b3a8c" opacity="0"><path d="M600 134 L610 144 M610 134 L600 144"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.59;0.6;0.92;1" dur="12s" repeatCount="indefinite"/></g>
+    <!-- winning strike -->
+    <g stroke="#1e8c3a" opacity="0"><path d="M605 110 L605 170"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.68;0.69;0.92;1" dur="12s" repeatCount="indefinite"/></g>
+  </g>
+
+  <!-- ===== shelf with a book per language ===== -->
+  <rect x="690" y="96" width="96" height="6" fill="#6e5440"/>
+  <rect x="696" y="102" width="4" height="10" fill="#4a3828"/>
+  <rect x="776" y="102" width="4" height="10" fill="#4a3828"/>
+  <rect x="698" y="54" width="14" height="42" fill="#A97BFF"/><rect x="701" y="60" width="8" height="2" fill="#e6d9ff"/>
+  <rect x="714" y="62" width="12" height="34" fill="#3572A5"/><rect x="717" y="68" width="6" height="2" fill="#c8ddf0"/>
+  <rect x="728" y="58" width="14" height="38" fill="#DA5B0B"/><rect x="731" y="64" width="8" height="2" fill="#ffd6bd"/>
+  <rect x="744" y="66" width="12" height="30" fill="#b07219"/><rect x="747" y="72" width="6" height="2" fill="#f2dcb5"/>
+  <rect x="758" y="72" width="22" height="24" fill="#2e7d4f" transform="rotate(-14 769 96)"/>
+
+  <!-- ===== monitor ===== -->
+  <rect x="340" y="100" width="224" height="138" fill="#2a2f3d"/>
+  <rect x="348" y="108" width="208" height="118" fill="#0a0e14"/>
+  <rect x="440" y="238" width="24" height="10" fill="#2a2f3d"/>
+  <rect x="420" y="246" width="64" height="4" fill="#3a4050"/>
+  <circle cx="552" cy="232" r="2" fill="#3ddc84"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+
+  <defs>
+    <clipPath id="l1"><rect x="354" y="114" height="18" width="0"><animate attributeName="width" values="0;0;200;200;0" keyTimes="0;0.02;0.14;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l2"><rect x="354" y="134" height="18" width="0"><animate attributeName="width" values="0;0;200;200;0" keyTimes="0;0.18;0.3;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l3"><rect x="354" y="154" height="18" width="0"><animate attributeName="width" values="0;0;200;200;0" keyTimes="0;0.34;0.46;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l4"><rect x="354" y="174" height="18" width="0"><animate attributeName="width" values="0;0;200;200;0" keyTimes="0;0.5;0.62;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l5"><rect x="354" y="194" height="18" width="0"><animate attributeName="width" values="0;0;200;200;0" keyTimes="0;0.66;0.78;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <g font-size="10.5">
+    <text x="356" y="127" fill="#8b95a7" clip-path="url(#l1)">adan@nairobi:~$ ./gradlew run</text>
+    <text x="356" y="147" fill="#3ddc84" clip-path="url(#l2)">✓ KidsTicTacToe  difficulty→adapt</text>
+    <text x="356" y="167" fill="#61afef" clip-path="url(#l3)">✓ ps-agents  Nairobi → Kisumu</text>
+    <text x="356" y="187" fill="#e5c07b" clip-path="url(#l4)">✓ route found (A* search)</text>
+    <text x="356" y="207" fill="#c678dd" clip-path="url(#l5)">→ learning: Kotlin · AI agents</text>
+  </g>
+  <rect x="356" y="212" width="7" height="10" fill="#3ddc84"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect>
+
+  <!-- ===== desk ===== -->
+  <rect y="250" width="800" height="12" fill="#7a5436"/>
+  <rect y="262" width="800" height="38" fill="#4d3423"/>
+  <rect y="250" width="800" height="2" fill="#9a6d47"/>
+
+
+  <!-- chai mug with steam -->
+  <rect x="604" y="226" width="22" height="24" fill="#e9e4da"/>
+  <rect x="626" y="231" width="6" height="12" fill="none" stroke="#e9e4da" stroke-width="3"/>
+  <rect x="606" y="228" width="18" height="4" fill="#b07a45"/>
+  <rect x="608" y="238" width="14" height="3" fill="#c0392b"/>
+  <g fill="#cfd6e6">
+    <rect x="608" y="214" width="3" height="3"><animate attributeName="y" values="222;200" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" repeatCount="indefinite"/></rect>
+    <rect x="615" y="214" width="3" height="3"><animate attributeName="y" values="222;198" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></rect>
+    <rect x="621" y="214" width="3" height="3"><animate attributeName="y" values="222;202" dur="2.4s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- notebook + pencil -->
+  <rect x="200" y="240" width="56" height="10" fill="#2e5e8c"/>
+  <rect x="204" y="236" width="48" height="4" fill="#e9e4da"/>
+  <rect x="262" y="246" width="34" height="3" fill="#f2c14e"/>
+  <rect x="296" y="246" width="4" height="3" fill="#e8a0a0"/>
+
+  <!-- label -->
+  <text x="24" y="285" font-size="12" fill="#d9b38c" letter-spacing="2">ADUKANI26 // NAIROBI, KENYA // NIGHT SHIFT</text>
+  <text x="776" y="285" font-size="12" fill="#d9b38c" text-anchor="end">☕ chai: hot</text>
+</svg>
