@@ -1,89 +1,44 @@
-<!-- ===================== HEADER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:000000,50:BB0000,100:006600&text=Adan%20Konse&fontColor=ffffff&fontSize=60&animation=fadeIn&desc=Nairobi%20%C2%B7%20Strathmore%20University&descAlignY=72&descSize=18" width="100%"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=adukani26&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=adukani26&mode=dark&v=2026-11-11" width="100%" alt="Adan's pixel studio" />
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00A86B&center=true&vCenter=true&width=620&lines=ICS+student+%40+Strathmore+University;Building+Android+apps+in+Kotlin;Teaching+agents+to+find+their+way+across+Kenya;Making+games+that+adapt+to+the+player" alt="Typing SVG"/>
-</p>
+<sub>The window shows the weather in Nairobi, Kenya right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Adukani26&color=006600&style=flat-square&label=profile+views"/>
-</p>
+<a href="https://github.com/adukani26">GitHub</a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=adukani26&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=adukani26&mode=dark&v=2026-11-11" width="100%" alt="About Adan: ICS student @ Strathmore · Android (Kotlin) · AI agents · Nairobi" />
+</picture>
 
-### 👋 Hey, I'm Adan
+### `> about`
 
-Informatics and Computer Science student at **Strathmore University**, Nairobi.
-I like building things people can actually use: mobile apps, small AI agents and tools for everyday problems.
-Right now I'm going deeper into **Android (Kotlin)** and **AI search and machine learning**.
+**Adan** — ICS student @ Strathmore · Android (Kotlin) · AI agents · Nairobi.
+Working on **KidsTicTacToe** right now.
 
-<!-- ===================== PROJECTS ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:000000,50:BB0000,100:006600&section=header" width="100%"/>
+`Nairobi, Kenya` · `4 followers` · `11 repositories`
 
-### 🛠️ Things I've built
+### `> stats`
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[KidsTicTacToe](https://github.com/Adukani26/KidsTicTacToe)** | Tic-tac-toe for kids aged 3–10, with an AI opponent whose difficulty adapts to how well the child is playing, so it's never too easy and never frustrating. | Mobile · AI |
-| **[PS-Agents](https://github.com/Adukani26/PS-Agents)** | A searching agent for a self-driving trailer that plans routes across a graph of Kenyan highways, e.g. Nairobi → Kisumu, and compares search strategies. | Python · Jupyter |
-| **Taskman** *(private)* | Task manager app for Android. | Kotlin |
-| **[urbanbot](https://github.com/Adukani26/urbanbot)** | Control dashboard for a city-maintenance robot at Konza Technopolis: live telemetry and camera feed, plus zone-by-zone job scheduling (mowing, clearing, patrols) sent to the robot over MQTT. | Node.js · Fastify · MQTT · Redis · Postgres · Docker |
-| **[Data-Wrangling](https://github.com/Adukani26/Data-Wrangling)** | Cleaning and reshaping messy real-world datasets. | Python · pandas |
-| **[Python-DSA](https://github.com/Adukani26/Python-DSA)** | Data structures and algorithms worked through in Python notebooks. | Python · Jupyter |
+| Commits | Pull requests | Stars | Best streak |
+|:-:|:-:|:-:|:-:|
+| **34** | **0** | **0** | **3 days** |
 
-<!-- ===================== STACK ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:000000,50:BB0000,100:006600&section=header" width="100%"/>
+### `> projects`
 
-### 💻 Tech I work with
+| Project | What it is |
+|---|---|
+| [**Data-Wrangling**](https://github.com/adukani26/Data-Wrangling) | Practical exercise 2 on data cleaning |
+| [**KidsTicTacToe**](https://github.com/adukani26/KidsTicTacToe) | Tic-Tac-Toe with adaptive difficulty for children aged 3–10 |
+| [**PS-Agents**](https://github.com/adukani26/PS-Agents) | Searching agent for a self-driving trailer: plans routes across a Kenyan highway graph (Nairobi → Kisumu) · Jupyter Notebook |
+| [**Python-DSA**](https://github.com/adukani26/Python-DSA) | Data structures and algorithms worked through in Python notebooks · Jupyter Notebook |
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=kotlin,java,python,js,php,cpp,html,css&perline=8" alt="Languages"/>
+### `> activity`
 
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=androidstudio,git,github,vscode,idea&perline=8" alt="Tools"/>
+Contributions this year: **44** · Best streak: **3 days**
 
-<!-- ===================== ABOUT ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:000000,50:BB0000,100:006600&section=header" width="100%"/>
-
-### 🧾 whoami
-
-```python
-class Adan:
-    based_in    = "Nairobi, Kenya 🇰🇪"
-    studying    = "BSc Informatics & Computer Science @ Strathmore"
-    focus       = ["Android (Kotlin)", "AI agents", "robotics dashboards", "data wrangling"]
-    learning    = "something new every semester"
-
-    def status(self):
-        return "debugging" if self.coffee < 1 else "shipping"
-```
-
-> *"It works on my machine."* — every student, the night before the deadline
-
-<!-- ===================== CONTACT ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:000000,50:BB0000,100:006600&section=header" width="100%"/>
-
-### 📫 Reach me
-
-<p>
-  <a href="mailto:adan.konse@strathmore.edu"><img src="https://skillicons.dev/icons?i=gmail" alt="Email"/></a>
-  <a href="https://github.com/Adukani26"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
-</p>
-
-<!-- ===================== STATS ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:000000,50:BB0000,100:006600&section=header" width="100%"/>
-
-### 📊 Numbers
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adukani26&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00A86B&icon_color=BB0000&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=Adukani26&theme=radical&hide_border=true&background=0d1117&ring=00A86B&fire=BB0000&currStreakLabel=00A86B" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <picture>
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com">GitSkins</a></sub>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adukani26/Adukani26/output/github-snake-dark.svg"/>
     <img src="https://raw.githubusercontent.com/Adukani26/Adukani26/output/github-snake.svg" alt="Snake eating my contribution graph"/>
   </picture>
