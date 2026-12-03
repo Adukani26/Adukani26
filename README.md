@@ -18,11 +18,11 @@
 
 ### `> whoami`
 
-- 🎓 **ICS student** at Strathmore University, Nairobi 🇰🇪
-- 📱 Building **Android apps in Kotlin**
-- 🤖 Into **AI agents** and **data wrangling**
-- 🛠️ Currently building **KidsTicTacToe**, a game whose AI adapts to the player
-- ☕ Runs on chai
+-  **ICS student** at Strathmore University, Nairobi 🇰🇪
+-  Building **Android apps in Kotlin**
+-  Into **AI agents** 
+-  Currently building **KidsTicTacToe**, a game whose AI adapts to the player
+-  Runs on RedBull
 
 ### `> inventory`
 
