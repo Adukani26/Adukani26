@@ -18,16 +18,11 @@
 
 ### `> whoami`
 
-```kotlin
-data class Developer(
-    val name: String = "Adan",
-    val base: String = "Nairobi, Kenya 🇰🇪",
-    val studying: String = "Informatics & Computer Science @ Strathmore University",
-    val focus: List<String> = listOf("Android (Kotlin)", "AI agents", "Data wrangling"),
-    val currentlyBuilding: String = "KidsTicTacToe — an AI opponent that adapts to the player",
-    val fuel: String = "chai ☕",
-)
-```
+- 🎓 **ICS student** at Strathmore University, Nairobi 🇰🇪
+- 📱 Building **Android apps in Kotlin**
+- 🤖 Into **AI agents** and **data wrangling**
+- 🛠️ Currently building **KidsTicTacToe**, a game whose AI adapts to the player
+- ☕ Runs on chai
 
 ### `> inventory`
 
